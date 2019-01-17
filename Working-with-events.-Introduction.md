@@ -32,3 +32,22 @@ if(myForm){
 
 }
 ```
+### Event listener for the DOM content loaded
+```
+// Event listener for a DOM content loaded
+document.addEventListener("DOMContentLoaded", contentLoaded);
+
+function contentLoaded(){
+	console.log("DOM Content loaded");
+}
+```
+The DOMContentLoaded event might be trigger before elements like images are loaded. That's why we have to define event listener functions for load events in the window object.
+
+```
+window.addEventListener("load", checkImages);
+
+function checkImages(){
+	const myImage = document.getElementById("myImage");
+	console.log(myImage.offsetWidth, myImage.offsetHeight);
+}
+```
