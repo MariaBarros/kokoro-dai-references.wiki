@@ -18,4 +18,16 @@ const clickableButton = document.getElementById("button1");
 		clickableButton.removeEventListener(e.type);
 	}	
 }
+
+// Event listener for a form
+// Getting a form by element id 
+const myForm = document.getElementById("myForm");
+if(myForm){
+	myForm.addEventListener("submit", formEventListener)
+
+	function formEventListener(e){
+		e.preventDefault();
+	}
+
+}
 ```
