@@ -3,7 +3,7 @@ Events represent any event that take place in the DOM and  can be user-generated
 The most common way to respond to an event is by addEventListener.
 
 ### Event Listener for a button in the DOM
-`//Getting the button by element id
+//Getting the button by element id
 
   const clickableButton = document.getElementById("button1");
   if (clickableButton){
@@ -14,4 +14,4 @@ The most common way to respond to an event is by addEventListener.
 	function btnEventListener(e){
 		console.log(e.type);
 	}
-}`
+}
