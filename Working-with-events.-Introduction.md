@@ -13,6 +13,7 @@ const clickableButton = document.getElementById("button1");
 
 	function btnEventListener(e){
 		console.log(e.type);
+                e.stopPropagation();
 		// You also can remove the event listener
 		clickableButton.removeEventListener(e.type);
 	}	
