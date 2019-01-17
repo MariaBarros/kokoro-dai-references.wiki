@@ -4,8 +4,9 @@ The most common way to respond to an event is by addEventListener.
 
 ### Event Listener for a button in the DOM
 `//Getting the button by element id
-const clickableButton = document.getElementById("button1");
-if (clickableButton){
+
+  const clickableButton = document.getElementById("button1");
+  if (clickableButton){
 	// Use the same function for responding to click and focus events
 	clickableButton.addEventListener("click", btnEventListener);
 	clickableButton.addEventListener("focus", btnEventListener);
