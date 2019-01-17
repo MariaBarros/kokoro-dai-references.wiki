@@ -2,9 +2,8 @@ Events represent any event that take place in the DOM. Each event contains prope
 
 We are going to use the most common way to respond to an event: the addEventListener method. addEventListener has two arguments: the event's type and a callback function.
 
-### Example: Event Listener for a button in the DOM
+### Event Listener for a button
 ```
-//Getting the button by element id                          ` 
 //Getting the button by element id                          ` 
 const clickableButton = document.getElementById("button1");
   if (clickableButton){
@@ -18,7 +17,9 @@ const clickableButton = document.getElementById("button1");
 		clickableButton.removeEventListener(e.type);
 	}	
 }
-
+```
+### Event Listener for a form
+```
 // Event listener for a form
 // Getting a form by element id 
 const myForm = document.getElementById("myForm");
