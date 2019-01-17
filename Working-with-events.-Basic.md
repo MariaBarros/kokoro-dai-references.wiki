@@ -1,8 +1,8 @@
-Events represent any event that take place in the DOM and  can be user-generated or by an API. Each event contains properties and methods.
+Events represent any event that take place in the DOM. Each event contains properties and methods.
 
-The most common way to respond to an event is by addEventListener.
+We are going to use the most common way to respond to an event: the addEventListener method. addEventListener has two arguments: the event's type and a callback function.
 
-### Event Listener for a button in the DOM
+### Example: Event Listener for a button in the DOM
 ```
 //Getting the button by element id                          ` 
 const clickableButton = document.getElementById("button1");
