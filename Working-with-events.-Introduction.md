@@ -5,6 +5,7 @@ We are going to use the most common way to respond to an event: the addEventList
 ### Example: Event Listener for a button in the DOM
 ```
 //Getting the button by element id                          ` 
+//Getting the button by element id                          ` 
 const clickableButton = document.getElementById("button1");
   if (clickableButton){
 	// Use the same function for responding to click and focus events
@@ -13,6 +14,8 @@ const clickableButton = document.getElementById("button1");
 
 	function btnEventListener(e){
 		console.log(e.type);
-	}
+		// You also can remove the event listener
+		clickableButton.removeEventListener(e.type);
+	}	
 }
 ```
