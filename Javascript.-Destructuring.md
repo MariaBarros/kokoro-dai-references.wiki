@@ -82,3 +82,32 @@ function sayIfValid({prop: s}){
 sayIfValid({prop: "It's valid!"}); // "It's valid!"
 sayIfValid({propp: "It's valid!"}); // undefined
 ```
+#### Nested objects
+```
+const nestedObj = {
+	title: "My address book",
+	entries:[
+		{
+			name: "Bob",
+			number: "12345",
+			address: "123 Madison St"
+		}
+	]
+};
+
+const {title, entries} = nestedObj;
+console.log(entries); // [object Object] {name: "Bob", number: "12345", address: "123 Madison St"}
+```
+
+What about if we want to extract a value from de entries object?. For example, we want to show the address value. So, we define:
+``
+const {title, entries: [{address}]};
+``
+Now, if we want to show the entries value, the console will show us an error: 'entries is not defined'
+``
+console.log(entries);
+``
+But if we want to show the address variable, the console will show us "123 Madison St"
+``
+console.log(address);
+``
