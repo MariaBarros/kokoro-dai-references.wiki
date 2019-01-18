@@ -97,6 +97,11 @@ const nestedObj = {
 
 const {title, entries} = nestedObj;
 console.log(entries); // [object Object] {name: "Bob", number: "12345", address: "123 Madison St"}
+
+// If we want to show the address value of all elements of entries:
+for(const {name, address} of entries){
+	console.log(`Name: ${name}, address: ${address}`);
+}
 ```
 
 What about if we want to extract a value from de entries object?. For example, we want to show the address value. So, we define:
