@@ -60,3 +60,25 @@ let firstName, lastName;
 > The object's keys should match with the variables names or attach to the object a key with a default value
 
 #### Using functions
+```
+// Defining the object in the args
+function stateUser({username: "Bob", role}){
+	console.log(username);
+}
+
+// Setting the variables in the body
+function stateUser2(obj){
+	const {username: "Bob", role} = obj;
+	console.log(username);
+}
+
+stateUser({username: "Steve", role: "Invited"}); // Steve
+stateUser({role: "Invited"}); // Bob
+
+function sayIfValid({prop: s}){
+	console.log(s);
+}
+
+sayIfValid({prop: "It's valid!"}); // "It's valid!"
+sayIfValid({propp: "It's valid!"}); // undefined
+```
