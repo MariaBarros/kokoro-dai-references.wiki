@@ -116,3 +116,12 @@ But if we want to show the address variable, the console will show us "123 Madis
 ``
 console.log(address);
 ``
+
+Even if we assign new variables
+``
+const {title, entries: [{name: nnn, address}]};
+``
+Now "name" is "nnn"
+``
+console.log(nnn, address) // "Bob" "123 Madison St"
+``
