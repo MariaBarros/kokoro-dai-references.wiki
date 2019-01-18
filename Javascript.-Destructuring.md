@@ -1,0 +1,1 @@
+"The destructuring assignment syntax is a Javascript espression that makes it possible to extract data from arrays or objects into distinct variables" - Mozilla Developer Network
