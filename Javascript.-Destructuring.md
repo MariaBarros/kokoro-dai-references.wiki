@@ -52,5 +52,11 @@ const {firstName, lastName, order = "100"} = obj; // order not match with a obje
 
 console.log(firstName, lastName); // Anne May
 
+// The second one
+let firstName, lastName;
+({firstName, lastName} = obj);
+
 ```
 > The object's keys should match with the variables names or attach to the object a key with a default value
+
+#### Using functions
