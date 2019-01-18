@@ -40,3 +40,17 @@ const colorArray = ["white", "black", "yellow", "blue", "red"];
 const [w,b,...restColors];
 console.log(w,b,restColors); // white black ["yellow", "blue", "red"]
 ```
+
+### Destructuring objects
+
+There are two ways for defining a destructured object
+
+```
+// The first one
+const obj = {"firstName": "Anne", "lastName": "May"};
+const {firstName, lastName, order = "100"} = obj; // order not match with a object key but it exists into the object with a default value = 100
+
+console.log(firstName, lastName); // Anne May
+
+```
+> The object's keys should match with the variables names or attach to the object a key with a default value
