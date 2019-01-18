@@ -26,7 +26,7 @@ const myPizzaArticle = (
 	`<article>
 		<h1>Pizza Ingredients</h1>
 		<ul>
-  			${pizzaToppings.map( (ingredient) => `<li>${ingredient}</li>`).join("\n")}
+  		${pizzaToppings.map( (ingredient) => `<li>${ingredient}</li>`).join("\n")}
 		</ul>
 	</article>`);
 ```
