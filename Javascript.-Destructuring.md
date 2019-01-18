@@ -118,10 +118,13 @@ console.log(address);
 ``
 
 Even if we assign new variables
+
 ``
 const {title, entries: [{name: nnn, address}]};
 ``
+
 Now "name" is "nnn"
+
 ``
 console.log(nnn, address) // "Bob" "123 Madison St"
 ``
