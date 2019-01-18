@@ -29,4 +29,6 @@ const myPizzaArticle = (
   		${pizzaToppings.map( (ingredient) => `<li>${ingredient}</li>`).join("\n")}
 		</ul>
 	</article>`);
+
+console.log(myPizzaArticle);
 ```
