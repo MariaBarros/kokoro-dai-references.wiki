@@ -73,7 +73,7 @@ function stateUser2(obj){
 }
 
 stateUser({username: "Steve", role: "Invited"}); // Steve
-stateUser({role: "Invited"}); // Bob
+stateUser2({role: "Invited"}); // Bob
 
 function sayIfValid({prop: s}){
 	console.log(s);
