@@ -2,7 +2,7 @@ We have to embed expressions into string literals because this template makes it
 
 The string is enclosed in back-ticks instead of single cuotes or double cuotes.
 
-###Example
+### Example
 ```
 const firstName = "Sally";
 const lastName = "Smith";
