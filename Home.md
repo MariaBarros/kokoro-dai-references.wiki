@@ -3,3 +3,4 @@ The content are organized by topics (programming languages in this case): Javasc
 ## Javascript
 * [Events](Javascript.-Events)
 * [Template Literals](Javascript.-Template-literals)
+* [Destructuring arrays and objects](Javascript.-Destructuring)
