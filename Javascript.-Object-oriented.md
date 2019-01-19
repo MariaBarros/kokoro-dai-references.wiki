@@ -15,7 +15,8 @@ function Ship(){
 ```
 Now, if we want to use this functions we'll create an object instance
 
-``
+```
 const myShip = new Ship();
-``
+myShip.whatAmI();
+```
 > When the instance is created, all the properties and methods are copied(!!!) over to the instance.
