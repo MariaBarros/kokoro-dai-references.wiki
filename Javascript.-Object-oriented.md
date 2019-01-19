@@ -13,7 +13,7 @@ function Ship(){
   }
 }
 ```
-Now, if we want to use this functions we'll create an object instance
+Now, if we want to use this functions we have to create an instance
 
 ```
 const myShip = new Ship();
