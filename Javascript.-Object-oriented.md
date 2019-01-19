@@ -2,7 +2,7 @@ With OOP (Object Oriented Programming) the basic idea is to use objects to repre
 
 Data and methods inside the object are encapsulated.
 
-Javascript is dynamic and does not provide a traditional class implementation per se. In Javascript we can define a "class" declaring a function. For example:
+Javascript is dynamic and does not provide a traditional class implementation per se. In Javascript we can define a "class" declaring a constructor function. For example:
 
 ```
 function Ship(){
