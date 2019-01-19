@@ -13,7 +13,7 @@ function Ship(){
   }
 }
 ```
-Now, in order to use this functions we do the instanciation
+Now, in order to use this functions we do the instanciating
 
 ```
 const myShip = new Ship();
