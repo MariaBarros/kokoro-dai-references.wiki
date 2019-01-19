@@ -7,3 +7,4 @@ The content are organized by topics (programming languages in this case): Javasc
 * [Template Literals](Javascript.-Template-literals)
 * [Destructuring arrays and objects](Javascript.-Destructuring)
 * [Error Handling](Javascript.-Error-Handling)
+* [Object Oriented](Javascript.-Object-oriented)
