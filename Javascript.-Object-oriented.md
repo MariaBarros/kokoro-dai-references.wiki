@@ -103,4 +103,4 @@ console.log(Animal.prototype.hasOwnProperty("getBreed")); // true
 
 ```
 
-As we can see is more efficient to define the method into the prototype than the constructor.
+> As we can see is more efficient to define the method into the prototype than the constructor.
