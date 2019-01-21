@@ -1,0 +1,56 @@
+Classes in ES6 are just syntatical sugar in Javascript's existing prototype-based inheritance. It just provides a simple, clean syntaxis to create objects and takes care of inheritance.
+
+Let's compare the Pre-ES6 way vs the ES6 way.
+
+```
+// The Pre-ES6 way
+function Person(name, age){
+	this.name = name;
+	this.age = age;	
+}
+
+Person.prototype.greetings = function(){
+	console.log(`Greetings!`);
+}
+
+// Employee inherits from Person
+function Employee(name, age, role){
+	Person.call(this, name, age);
+	this.role = role;
+}
+
+// Copy prototype methods from Person
+Employee.prototype = Object.create(Person.prototype);
+// Declare Employee constructor
+Employee.prototype.constructor = Employee;
+
+const bill = new Employee("Bill", 30, "admin");
+bill.greetings();
+```
+The ES6 way: using the key class
+```
+class Person{
+	constructor(name, age){
+		this.name = name;
+		this.age = age;
+	}
+
+	greetings(){
+		console.log("Greetings!");
+	}
+}
+
+const bob = new Person("Bob", 20);
+// We can view the Person methods
+console.log(Person.prototype); // the methods are constructor and greetings
+bob.greetings(); // "Greetings!"
+```
+
+What it does happen if we want to change the greetings method? We have to change the method in the Person prototype.
+```
+Person.prototype.greetings = function(){
+	console.log("Now I say something else");
+}
+
+bob.greetings(); // "Now I say something else"
+```
