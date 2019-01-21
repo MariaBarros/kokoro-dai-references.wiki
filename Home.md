@@ -8,3 +8,4 @@ The content are organized by topics (programming languages in this case): Javasc
 * [Destructuring Arrays and Objects](Javascript.-Destructuring)
 * [Error Handling](Javascript.-Error-Handling)
 * [Object Oriented](Javascript.-Object-oriented)
+* [Object Inheritance](Javascript.-Object-Inheritance)
