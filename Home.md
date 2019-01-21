@@ -9,3 +9,4 @@ The content are organized by topics (programming languages in this case): Javasc
 * [Error Handling](Javascript.-Error-Handling)
 * [Object Oriented](Javascript.-Object-oriented)
 * [Object Inheritance](Javascript.-Object-Inheritance)
+* [Classes](Javascript.-Classes)
