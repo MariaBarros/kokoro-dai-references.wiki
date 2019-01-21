@@ -50,4 +50,47 @@ console.log(barky.makeNoise()); // barky.makeNoise() is not a function
 That's bacause Dog prototype doesn't have the makeNoise function yeat. It has only the constructor method in its prototype. Check this with:
 ```
 console.log(Dog.prototype);
+console.log(Animal.prototype);
+```
+In order to call the makeNoise method, we have to copy the Animal prototype into Dog prototype before creating a new dog object, and we also have to specify the Dog constructor:
+
+```
+Dog.prototype = Object.create(Animal.prototype);
+Dog.prototype.constructor = Dog;
+const barky = New Dog("Barky", 1, "Labrador");
+console.log(barky.makeNoise()); // // "generic animal noise"
+// Check the Dog prototype if you want to see the its methods
+console.log(Dog.prototype);
+
+```
+
+Now, if we want to re define the makeNoise function for Dog objects:
+```
+//Place this before creating a new dog object
+Dog.prototype.makeNoise = function(){
+	console.log("Guau!");
+}
+```
+Let's see a complete example for Cat object
+
+```
+function Cat(name, age, coloration){
+	// Call Animal from Dog context
+	Animal.call(this, name, age);	
+	this.coloration = coloration;	
+}
+
+Cat.prototype.scratchPost = function(){
+	console.log("Cat has scratched the post");
+}
+
+Cat.prototype = Object.create(Animal.prototype);
+Cat.prototype.constructor = Cat;
+
+Cat.prototype.makeNoise = function(){
+	console.log("Miau!");
+}
+
+const kitty = new Cat("Kitty", 3, "tabby");
+kitty.makeNoise(); // "Miau"
 ```
