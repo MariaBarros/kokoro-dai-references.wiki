@@ -1,5 +1,7 @@
 Classes in ES6 are just syntatical sugar in Javascript's existing prototype-based inheritance. It just provides a simple, clean syntaxis to create objects and takes care of inheritance.
 
+> You can see more about [Object Oriented](https://github.com/MariaBarros/kokoro-dai-references/wiki/Javascript.-Object-oriented) and [Object Inheritance](https://github.com/MariaBarros/kokoro-dai-references/wiki/Javascript.-Object-Inheritance) in this repository.
+
 Let's compare the Pre-ES6 way vs the ES6 way.
 
 ```
