@@ -15,19 +15,8 @@ Person.prototype.greetings = function(){
 	console.log(`Greetings!`);
 }
 
-// Employee inherits from Person
-function Employee(name, age, role){
-	Person.call(this, name, age);
-	this.role = role;
-}
-
-// Copy prototype methods from Person
-Employee.prototype = Object.create(Person.prototype);
-// Declare Employee constructor
-Employee.prototype.constructor = Employee;
-
-const bill = new Employee("Bill", 30, "admin");
-bill.greetings();
+const bill = new Person("Bill", 30);
+bill.greetings(); // "Greetings!"
 ```
 The ES6 way: using the key class
 ```
@@ -55,4 +44,36 @@ Person.prototype.greetings = function(){
 }
 
 bob.greetings(); // "Now I say something else"
+```
+**Class Inheritance**
+The Pre-ES6 way:
+```
+// Employee inherits from Person
+function Employee(name, age, role){
+	Person.call(this, name, age);
+	this.role = role;
+}
+
+// Copy prototype methods from Person
+Employee.prototype = Object.create(Person.prototype);
+// Declare Employee constructor
+Employee.prototype.constructor = Employee;
+```
+The ES6 way:
+```
+// Super keyword calls functions of an object's parent class
+class Employee extends Person{
+	constructor(name, age, role){
+		super(name, age); // Use supper instead of Person.call. It must be in the first line of the class constructor
+		this.role = role;
+	}
+	sayGreeting(){
+		const parentString = super.greetings();
+		console.log(`${this.name} says ${parentString}`);
+	}
+}
+
+const employee = new Employee("Bob", 20, "admin");
+employee.sayGreeting(); // "Bob says Now I say something else"
+employee.greetings(); // "Now I say something else"
 ```
