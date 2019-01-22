@@ -3,8 +3,8 @@
 Promises (similar to callbacks) are used for async computations. Think of a promise as representating as a value that may be available now, later or never. Through promises we can associate a handler with a async action.
 
 A promise exists in three states:
-*Pending: initial state, not fulfilled
-*Fulfilled: OK! Got it
+* Pending: initial state, not fulfilled
+* Fulfilled: OK! Got it
 * Rejected: failed
 
 Promise constructor has two callback functions as parameterss: one for the fulfilled Promise state, and the other for the rejected Promise state.
