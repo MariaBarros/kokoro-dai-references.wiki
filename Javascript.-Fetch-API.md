@@ -23,9 +23,64 @@ A basic fetch request is really simple to set up. Have a look at the following c
 ```
 fetch('http://example.com/movies.json')
   .then(function(response) {
+  	// Extract the JSON body content from the response
+  	// We use the json() method (defined on the Body mixin, 
+  	// which is implemented by both the Request and Response objects.
     return response.json();
   })
   .then(function(myJson) {
     console.log(JSON.stringify(myJson));
-  });
+});
+```
+
+Fetch requests are controlled by the connect-src directive of [Content Security Policy](https://developer.mozilla.org/en-US/docs/Security/CSP/CSP_policy_directives) rather than the directive of the resources it's retrieving.
+
+The ``fetch()`` method can optionally accept a second parameter, an ``init`` object that allows you to control a number of different settings:
+
+See [fetch()](https://developer.mozilla.org/en-US/docs/Web/API/WindowOrWorkerGlobalScope/fetch) for the full options available, and more details.
+
+Example: POST method implementation
+```
+postData(`http://example.com/answer`, {answer: 42})
+  .then(data => console.log(JSON.stringify(data))) // JSON-string from `response.json()` call
+  .catch(error => console.error(error));
+
+function postData(url = ``, data = {}) {
+  // Default options are marked with *
+    return fetch(url, {
+        method: "POST", // *GET, POST, PUT, DELETE, etc.
+        mode: "cors", // no-cors, cors, *same-origin
+        cache: "no-cache", // *default, no-cache, reload, force-cache, only-if-cached
+        credentials: "same-origin", // include, *same-origin, omit
+        headers: {
+            "Content-Type": "application/json",
+            // "Content-Type": "application/x-www-form-urlencoded",
+        },
+        redirect: "follow", // manual, *follow, error
+        referrer: "no-referrer", // no-referrer, *client
+        body: JSON.stringify(data), // body data type must match "Content-Type" header
+    })
+    .then(response => response.json()); // parses response to JSON
+}
+```
+**Sending a request with credentials included**
+To cause browsers to send a request with credentials included, even for a cross-origin call, add ``credentials: 'include'`` to the ``init`` object you pass to the ``fetch()`` method.
+
+```
+fetch('https://example.com', {
+  credentials: 'include'  
+})
+```
+If you only want to send credentials if the request URL is on the same origin as the calling script, add ``credentials: 'same-origin'``.
+```
+// The calling script is on the origin 'https://example.com'
+fetch('https://example.com', {
+  credentials: 'same-origin'  
+})
+```
+To instead ensure browsers don’t include credentials in the request, use ``credentials: 'omit'``.
+```
+fetch('https://example.com', {
+  credentials: 'omit'  
+})
 ```
