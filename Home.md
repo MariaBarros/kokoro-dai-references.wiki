@@ -12,3 +12,4 @@ The content are organized by topics (programming languages in this case): Javasc
 * [Classes](Javascript.-Classes)
 * [Callbacks](Javascript.-Callbacks)
 * [Promises](Javascript.-Promises)
+* [Fetch API](Javascript.-Fetch-API)
