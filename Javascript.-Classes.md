@@ -77,3 +77,26 @@ const employee = new Employee("Bob", 20, "admin");
 employee.sayGreeting(); // "Bob says Now I say something else"
 employee.greetings(); // "Now I say something else"
 ```
+**Static Methods**
+Another type of method we can have in a class is a **static method**. The difference between the regular and the static method is that only the class can invoke the static method; a class instance can't. For example, let's define the static method: **router**:
+
+```
+class Employee extends Person{
+	constructor(name, age, role){
+		super(name, age); 
+		this.role = role;
+	}
+	sayGreeting(){
+		const parentString = super.greetings();
+		console.log(`${this.name} says ${parentString}`);
+	}
+        static router(){
+                return 'employee';
+        }
+}
+
+const employee2 = new Employee("Carl", 20, "admin");
+employee2.sayGreeting(); // "Carl says Now I say something else"
+employee2.router(); // "Error employee2.router is not a function"
+console.log(Employee.router()); // "employee"
+```
