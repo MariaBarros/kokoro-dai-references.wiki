@@ -10,3 +10,4 @@ The content are organized by topics (programming languages in this case): Javasc
 * [Object Oriented](Javascript.-Object-oriented)
 * [Object Inheritance](Javascript.-Object-Inheritance)
 * [Classes](Javascript.-Classes)
+* [Callbacks](Javascript.-Callbacks)
