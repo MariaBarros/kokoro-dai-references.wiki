@@ -25,8 +25,7 @@ testPromise.then((resolveMessage)=>{
 
 Another way for doing this is:
 ```
-testPromise
-	.then(resolveMessage => console.log(resolveMessage))
+testPromise.then(resolveMessage => console.log(resolveMessage))
 	.then(()=> console.log("This is running after the promise is resolve"))
 	.catch((err)=> console.log(`Error: ${err}`));
 
